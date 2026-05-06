@@ -1,0 +1,9 @@
+[
+  {
+    "appium:platformVersion": "17.5",
+    "appium:deviceName": "iPhone 15",
+    "appium:udid": "636E3761-1EA4-463C-9DB4-0751312EE660",
+    "appium:wdaLocalPort": "8101",
+    "tag": "15"
+  }
+]

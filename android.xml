@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Halk Bank Login Automation Suite">
+
+    <!-- ANDROID EXECUTION: Filters for the 'android' group -->
+    <test name="Android Login Flow">
+        <parameter name="device" value="pixel7"/>
+        <parameter name="platform" value="android"/>
+        <groups>
+            <run>
+                <include name="android"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="org.halkKatilim.tests.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>

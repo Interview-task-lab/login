@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Halk Bank Login Automation Suite">
+
+    <!-- IOS EXECUTION: Filters for the 'ios' group -->
+    <test name="iOS Login Flow">
+        <parameter name="device" value="15"/>
+        <parameter name="platform" value="ios"/>
+        <groups>
+            <run>
+                <include name="ios"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="org.halkKatilim.tests.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>

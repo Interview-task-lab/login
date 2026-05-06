@@ -1,0 +1,9 @@
+[
+  {
+    "appium:platformVersion": "16.0",
+    "appium:deviceName": "Pixel_7",
+    "appium:udid": "",
+    "appium:systemPort": "8201",
+    "tag": "pixel7"
+  }
+]
